@@ -1,4 +1,4 @@
-# snyk-find-duplicate-target
+# find-snyk-duplicate-targets
 
 CLI to find Snyk targets for the **same repository URL** imported through two different SCM integrations, produce a reviewable report, then delete duplicate targets on the **remove** integration.
 
