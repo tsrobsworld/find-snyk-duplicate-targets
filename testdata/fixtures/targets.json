@@ -1,0 +1,78 @@
+{
+  "jsonapi": { "version": "1.0" },
+  "data": [
+    {
+      "type": "target",
+      "id": "src-target-1",
+      "attributes": {
+        "display_name": "acme/service-a",
+        "url": "https://github.com/acme/service-a",
+        "is_private": false
+      },
+      "relationships": {
+        "integration": {
+          "data": {
+            "type": "integration",
+            "id": "github-int-id",
+            "attributes": { "integration_type": "github" }
+          }
+        }
+      }
+    },
+    {
+      "type": "target",
+      "id": "dest-target-1",
+      "attributes": {
+        "display_name": "acme/service-a",
+        "url": "https://github.com/acme/service-a",
+        "is_private": false
+      },
+      "relationships": {
+        "integration": {
+          "data": {
+            "type": "integration",
+            "id": "gca-int-id",
+            "attributes": { "integration_type": "github-cloud-app" }
+          }
+        }
+      }
+    },
+    {
+      "type": "target",
+      "id": "src-only",
+      "attributes": {
+        "display_name": "acme/unique",
+        "url": "https://github.com/acme/unique",
+        "is_private": false
+      },
+      "relationships": {
+        "integration": {
+          "data": {
+            "type": "integration",
+            "id": "github-int-id",
+            "attributes": { "integration_type": "github" }
+          }
+        }
+      }
+    },
+    {
+      "type": "target",
+      "id": "no-url-target",
+      "attributes": {
+        "display_name": "acme/cli-import",
+        "url": null,
+        "is_private": true
+      },
+      "relationships": {
+        "integration": {
+          "data": {
+            "type": "integration",
+            "id": "github-int-id",
+            "attributes": { "integration_type": "github" }
+          }
+        }
+      }
+    }
+  ],
+  "links": {}
+}

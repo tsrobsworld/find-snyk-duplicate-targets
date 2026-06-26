@@ -1,0 +1,10 @@
+/bin/
+/dist/
+/snyk-find-duplicate-target
+*.exe
+/vendor/
+.env
+.env.*
+report.json
+*.log
+.idea/
